@@ -1,0 +1,28 @@
+#---------------------------------------
+#-------- Loop ==> While Training ----------------
+#---------------
+#-- While Condition is True
+#- The code will Run Until Condition Become False
+#---------------------------------------
+myF = ["Yo","Mo","Ka","Sa","Sh","Ma","Se","Ma","Na"]
+
+# print(len(myF)) # 9 
+
+a = 0 
+
+while a < len(myF) :
+    print(f"#{str(a+1).zfill(2)} {myF[a]}")
+    a += 1 
+
+
+
+# print(myF[0])    
+# print(myF[1])    
+# print(myF[2])    
+# print(myF[3])    
+# print(myF[4])    
+# print(myF[5])    
+# print(myF[6])    
+# print(myF[7])    
+# print(myF[8])    
+    
